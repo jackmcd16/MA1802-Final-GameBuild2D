@@ -1,0 +1,24 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Levels/Level1.umap",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/IA_Move.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/IMC_Player.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/BP_Adventurer.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/BP_Adevnturer_Gamemode.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/BP_Adventurer_Gamemode.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/BP_Adventurer_Controller.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/IMC_Adventurer.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/NewBlueprint.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/BP_Player_Controller.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/BP_Player.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/BP_.uasset",
+				"C:/Unreal Projects/FinalGameBuild2D/FinalGB2D/Content/Blueprints/Inputs/BP_Adevnturer_Controller.uasset"
+			]
+		}
+	]
+}
